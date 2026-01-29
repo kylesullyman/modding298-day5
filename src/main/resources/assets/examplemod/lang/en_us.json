@@ -1,0 +1,29 @@
+{
+  "itemGroup.examplemod": "Example Mod Tab",
+  "block.examplemod.example_block": "Example Block",
+  "item.examplemod.example_item": "Example Item",
+
+  "examplemod.configuration.title": "Example Mod Configs",
+  "examplemod.configuration.section.examplemod.common.toml": "Example Mod Configs",
+  "examplemod.configuration.section.examplemod.common.toml.title": "Example Mod Configs",
+  "examplemod.configuration.items": "Item List",
+  "examplemod.configuration.logDirtBlock": "Log Dirt Block",
+  "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "examplemod.configuration.magicNumber": "Magic Number",
+
+  "block.examplemod.cheese_block": "Cheese Block",
+  "block.examplemod.rubiks_block": "Rubik's Block",
+  "block.examplemod.corgi_dispenser_block": "Corgi Dispenser Block",
+  "block.examplemod.boom_block": "Boom Block",
+  "item.examplemod.op_pickaxe": "OP Pickaxe",
+  "item.examplemod.cheese_item": "Cheese Item",
+  "item.examplemod.dupont_pickaxe": "Yes, this is a Dupont Pickaxe",
+
+  "item.examplemod.transmutation_wand_handle": "Transmutation Wand Handle",
+  "item.examplemod.transmutation_wand_head": "Transmutation Wand Head",
+  "item.examplemod.transmutation_wand": "Transmutation Wand",
+
+  "item.examplemod.corgi_spawn_egg": "Corgi Spawn Egg",
+
+  "item.examplemod.poop": "Corgi Poop"
+}
